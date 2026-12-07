@@ -1,5 +1,5 @@
 # Sales and Profitability Analysis
-**By Moses Noah, June 2026**
+**By Moses Noah, June 2026.**
 
 ## Project Overview
 This project analyzes fictional transaction and demographics data across four product categories, four physical regions and two sales channels, in order to evaluate business performance and narrow down the origin of revenue and profit leakage.
